@@ -190,7 +190,7 @@ Toàn bộ phần bài làm được triển khai trên 7 hàm TODO trong [lab/s
 ### 6.2. Khai báo sử dụng AI (minh bạch)
 
 - **Công cụ AI đã sử dụng:**
-  - **Antigravity / Gemini:** Hỗ trợ khảo sát cấu trúc repository và quy định, triển khai 7 hàm TODO trong `lab/src/template.py`, chạy kiểm thử thật trong môi trường `.venv` (`check_frozen.py`, `autograder`, `test_edge_cases.py`, `test_frozen.py`, `test_content_scope.py`), lưu log thực tế, quản lý commit theo milestone, và hỗ trợ tổng hợp/hoàn thiện văn bản báo cáo này (sau khi học viên xác nhận đã trao đổi và được coach cho phép ngoại lệ).
+  - **Antigravity / Gemini:** Hỗ trợ khảo sát cấu trúc repository và quy định, triển khai 7 hàm TODO trong `lab/src/template.py`, chạy kiểm thử thật trong môi trường `.venv` (`check_frozen.py`, `autograder`, `test_edge_cases.py`, `test_frozen.py`, `test_content_scope.py`), lưu log thực tế, quản lý commit theo milestone.
   - **ChatGPT:** Hỗ trợ phân tích yêu cầu đề bài, giải thích khái niệm và lập bản nháp khung nội dung báo cáo ban đầu.
 - **Tính trung thực của bằng chứng:** Mọi số liệu, mã băm SHA-256, commit SHA và nội dung hai file log [pytest-core.txt](../../lab/results/pytest-core.txt), [pytest-edge.txt](../../lab/results/pytest-edge.txt) đều xuất phát trực tiếp từ quá trình chạy chương trình thật trên máy, không tự tạo hay sửa tay kết quả kiểm thử, không chỉnh sửa bất kỳ file FROZEN nào.
 - **Trách nhiệm tự kiểm chứng của học viên:** Học viên tự rà soát toàn bộ nội dung báo cáo này, đọc lại mã nguồn [lab/src/template.py](../../lab/src/template.py) và [lab/src/pipeline_engine.py](../../lab/src/pipeline_engine.py), tự chạy kiểm chứng lại trên máy trước khi nộp link lên LMS, và tự chịu trách nhiệm giải trình trực tiếp từng phần khi vấn đáp với TA/Coach.
